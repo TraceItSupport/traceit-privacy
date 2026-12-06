@@ -121,10 +121,11 @@ offenen Lebensmitteldatenbank (Open Food Facts, Frankreich). Übertragen werden 
 der gescannte Barcode oder dein Suchbegriff. Open Food Facts erhält dabei technisch
 notwendige Verbindungsdaten, unter anderem die IP-Adresse. Dein Tagebuch, dein
 Profil, deine Gesundheitsdaten und dein Community-Konto werden nicht übertragen; die
-Anfrage enthält keine Kennung, die dich oder dein Gerät identifiziert.
+Anfrage enthält keine Kennung, die dich oder dein Gerät identifiziert. Gibt es ein
+Packungsfoto, lädt die App es ebenfalls von Open Food Facts.
 
-Verwendest du ein gefundenes Produkt, speichert TraceIt es als eigenes Lebensmittel
-lokal auf deinem Gerät. Es wird nicht an den Community-Dienst übertragen. Ohne
+Verwendest du ein gefundenes Produkt, speichert TraceIt es samt Foto als eigenes
+Lebensmittel lokal auf deinem Gerät. Es wird nicht an den Community-Dienst übertragen. Ohne
 Internetverbindung findet keine Anfrage statt. Die Datenschutzhinweise von Open Food
 Facts findest du unter
 [world.openfoodfacts.org/privacy](https://world.openfoodfacts.org/privacy).
@@ -465,10 +466,11 @@ the app asks **Open Food Facts**, a free, open food database (Open Food Facts,
 France). Only the scanned barcode or your search term is sent. Open Food Facts
 receives technically necessary connection data, including the IP address. Your
 diary, profile, health data, and Community account are not sent; the request
-contains no identifier for you or your device.
+contains no identifier for you or your device. If there is a package photo, the
+app also loads it from Open Food Facts.
 
-If you use a product that was found, TraceIt saves it as your own food locally on
-your device. It is not sent to the Community service. Without an internet
+If you use a product that was found, TraceIt saves it, including its photo, as your
+own food locally on your device. It is not sent to the Community service. Without an internet
 connection, no request is made. See the Open Food Facts privacy notice at
 [world.openfoodfacts.org/privacy](https://world.openfoodfacts.org/privacy).
 
