@@ -102,19 +102,19 @@
   <main>
     <article>
 <h1 id="datenschutzerklärung-für-traceit">Datenschutzerklärung für TraceIt</h1>
-<p><strong>Stand: 15. August 2026</strong></p>
+<p><strong>Stand: 6. Dezember 2026</strong></p>
 <p>Diese Datenschutzerklärung beschreibt, wie die iOS-App <strong>TraceIt</strong>
 personenbezogene Daten verarbeitet. TraceIt ist eine Ernährungs- und
 Fortschritts-App für iPhone.</p>
 <h2 id="verantwortlicher-und-kontakt">Verantwortlicher und Kontakt</h2>
-<p>Oliver Heidebroek<br>
+<p>Oliver Heidebroek
 E-Mail: <a href="mailto:TraceItSupport@icloud.com">TraceItSupport@icloud.com</a></p>
 <h2 id="kurzfassung">Kurzfassung</h2>
 <p>Private Profil-, Ernährungs-, Tagebuch-, Aktivitäts-, Gewichts-, Wasser-,
 Rezept- und Einstellungsdaten werden in TraceIt 1.0 lokal auf deinem iPhone
-gespeichert. Sie werden weder an den Community-Dienst noch an eine private
-CloudKit-Datenbank übertragen. Nur wenn du Community-Funktionen bewusst nutzt,
-werden die nachfolgend beschriebenen Community- und Kontodaten an den
+gespeichert. Sie werden nicht an den Community-Dienst oder einen privaten Cloudspeicher
+übertragen. Nur wenn du Community-Funktionen bewusst nutzt oder Haushaltsbestände
+ausdrücklich freigibst, werden die nachfolgend beschriebenen Inhalts- und Kontodaten an den
 Community-Dienst
 übertragen.</p>
 <p>TraceIt verwendet keine Werbe- oder Tracking-SDKs, betreibt kein
@@ -127,19 +127,79 @@ Daten.</p>
 Aktivitätslevel, Ernährungsziel und Einheitensystem;</li>
 <li>Ernährungs- und Tagebuchdaten wie Mahlzeiten, Lebensmittel, Portionsgrößen,
 Nährwerte, Barcodes, Favoriten und eigene Lebensmittel;</li>
-<li>Gewicht, Wasser, Aktivitäten, Schritte, aktive Kalorien, Notizen und
-Tagesfortschritt;</li>
+<li>Gewicht, Wasser, Notizen und Tagesfortschritt sowie gegebenenfalls lokale
+Aktivitäts-Alteinträge aus einer früheren Testversion;</li>
 <li>Rezepte, Zutaten, Zubereitungsschritte, Portionen und optionale Bilder;</li>
 <li>Kamera- und Fotoeingaben für Barcodes, Nährwerttabellen sowie Lebensmittel-
 oder Rezeptbilder;</li>
 <li>App-Einstellungen und Onboarding-Status.</li>
 </ul>
-<p>Diese privaten Daten bleiben lokal, sofern du sie nicht selbst exportierst,
+<p>Diese privaten Daten bleiben lokal, sofern du sie nicht selbst in einem Backup sicherst,
 teilst oder bei einer Lebensmitteleinreichung ausdrücklich mitsendest. Wenn du
 für ein lokales Lebensmittel ein Bild hinterlegt hast und dessen Einreichung
 bestätigst, wird dieses Lebensmittelbild zusammen mit der Prüfkopie an den
 Community-Dienst übertragen. Rezeptbilder und alle anderen lokalen Bilder
 werden in TraceIt 1.0 nicht mit einer Community-Einreichung übertragen.</p>
+<h2 id="widget-und-schnellaktionen">Widget und Schnellaktionen</h2>
+<p>Wenn du das TraceIt-Widget auf deinem Home-Bildschirm hinzufügst, zeigt es die
+verbleibenden Kalorien und das Wasser von heute. Dafür legt TraceIt eine kleine
+Tageszusammenfassung in einem gemeinsamen Speicherbereich auf deinem Gerät ab
+(App Group), den nur TraceIt und sein Widget lesen können. Diese Werte verlassen
+dein Gerät nicht und werden von iOS als vertraulich gekennzeichnet, sodass das
+System sie in gesperrten oder geteilten Ansichten ausblenden kann. Widget-Knöpfe
+und die Schnellaktionen am App-Symbol öffnen nur die passende Stelle in der App
+und tragen nichts selbst ein.</p>
+<h2 id="verschlüsselte-backups">Verschlüsselte Backups</h2>
+<p>Du kannst deine lokalen privaten Daten ausdrücklich über den iOS-Dateidialog in einem
+verschlüsselten Backup sichern. Ein unverschlüsselter CSV- oder JSON-Export wird in
+TraceIt 1.0 nicht angeboten. Portable <code>.traceitbackup</code>-Dateien enthalten den vollständigen lokalen Datenbestand, lokale Bilder
+sowie Tagebuch- und Supplement-Erinnerungseinstellungen und werden mit einem von dir
+vergebenen Passwort verschlüsselt. Das Passwort wird nur auf deinem Gerät verarbeitet,
+weder von TraceIt gespeichert noch an den Community-Dienst übertragen und kann bei Verlust
+nicht wiederhergestellt werden.</p>
+<p>Du bestimmst den Speicherort und damit auch, ob ein von dir gewählter Dateianbieter die
+Backup-Datei verarbeitet. TraceIt und der Verantwortliche erhalten diese Datei
+nicht. Eine Wiederherstellung prüft die Datei vollständig und ersetzt nach deiner erneuten
+Bestätigung den lokalen privaten Datenbestand; sie verändert dein getrenntes Community-Konto
+nicht.</p>
+<h2 id="ausdrücklich-geteilter-haushalt">Ausdrücklich geteilter Haushalt</h2>
+<p>Nach separater Anmeldung kannst du ausdrücklich einen Haushalt erstellen oder ihm
+beitreten und Einkaufspositionen, Vorräte und Meal-Prep-Bestände freigeben. Erst
+die bestätigte Freigabe überträgt diese Daten einschließlich Produktbezug, Mengen,
+Einheiten und Einkaufswirkungsbelegen an den Dienst. Andere Haushaltsmitglieder
+können die geteilten Daten sehen und bearbeiten. Mitgliedschaft und ein selbst
+gewählter Mitgliedsname gehören zu dieser Funktion. Anmeldung allein teilt keine
+lokalen Daten. Ausstehende Änderungen werden lokal vorgehalten und beim nächsten
+möglichen Abgleich erneut übertragen.
+Wochenplandaten, die in einer früheren Testversion mit dem Haushalt geteilt wurden,
+können weiterhin auf dem Server liegen und für seine Mitglieder sichtbar sein.</p>
+<p>Tagebuch, Profil, Ziele, Gewicht, Wasser, Supplements, HealthKit-Daten und
+personenbezogene Verzehrseinträge werden nicht geteilt. Einkaufspositionen
+gelangen erst nach ausdrücklicher Bestätigung in die geteilte Einkaufsliste.</p>
+<h2 id="mitteilungen-für-den-haushalt">Mitteilungen für den Haushalt</h2>
+<p>Wenn du in einem geteilten Haushalt bist, kannst du Mitteilungen für diesen Haushalt
+einschalten. Erst dein Einschalten fordert die iOS-Mitteilungsberechtigung an. Dann
+speichert der Community-Dienst das Push-Token dieses Geräts (eine von Apple vergebene
+Kennung für Mitteilungen) zusammen mit deinem Community-Konto und der Angabe, ob es sich
+um eine Test- oder App-Store-Version handelt. Ändert ein anderes Mitglied Einkaufsliste,
+Vorrat oder Meal Prep, wird über den Apple Push Notification Service eine Mitteilung mit
+dem Haushaltsnamen, dem Mitgliedsnamen und der Art der Änderung an deine Geräte gesendet.
+Tagebuch-, Gewichts- oder Gesundheitsdaten enthalten diese Mitteilungen nicht.</p>
+<p>Schaltest du die Mitteilungen aus, meldest du dich ab oder löschst du dein
+Community-Konto, wird das Push-Token gelöscht.</p>
+<h2 id="rezeptimport-über-eine-url">Rezeptimport über eine URL</h2>
+<p>Wenn du ausdrücklich eine öffentliche HTTPS-Rezeptadresse importierst, ruft die
+App die gewählte Website und gegebenenfalls deren Weiterleitungsziele ab. Der
+Websitebetreiber erhält dabei technisch notwendige Verbindungsdaten, unter anderem
+die IP-Adresse und die abgerufene URL. Du prüfst den Entwurf lokal; erst dein
+Speichern legt ein lokales Rezept an. Daraus entsteht keine Community-Veröffentlichung.</p>
+<h2 id="lokale-erinnerungen">Lokale Erinnerungen</h2>
+<p>Tagebuch- und Supplement-Erinnerungen sind optional und zunächst ausgeschaltet.
+Erst dein Aktivieren fordert die iOS-Mitteilungsberechtigung an. Zeiten, Wochentage
+und Routinen bleiben auf dem Gerät. Neutrale Mitteilungen nennen keine Lebensmittel,
+Kalorien, Supplementnamen oder Dosierungen. Antippen öffnet die Ansicht und bucht
+nichts. iOS, Focus und Systemeinstellungen können die Zustellung begrenzen; die
+Funktion ist kein medizinischer oder zeitkritischer Alarm.</p>
 <h2 id="community-konto-und-community-inhalte">Community-Konto und Community-Inhalte</h2>
 <p>Du kannst den öffentlichen Community-Katalog ohne Community-Konto lesen. Für
 Lebensmittel- oder Rezepteinreichungen und strukturierte Inhaltsmeldungen ist
@@ -192,17 +252,21 @@ entfernen.</p>
 <h2 id="community-dienstleister">Community-Dienstleister</h2>
 <p>TraceIt nutzt einen technischen Community-Dienstleister für Authentifizierung,
 Einreichungen, Moderation, Meldungen und den öffentlichen Katalog. Der
-Dienstleister verarbeitet dabei nur die oben beschriebenen Community-, Konto-
-und technischen Betriebsdaten, nicht deine privaten Trackingdaten.</p>
+Dienstleister verarbeitet dabei nur die oben beschriebenen Community-, Konto-,
+ausdrücklich freigegebenen Haushalts- und technischen Betriebsdaten, nicht deine
+privaten Trackingdaten.</p>
 <h2 id="apple-health">Apple Health</h2>
-<p>Die Verbindung mit Apple Health ist optional. Nachdem TraceIt die Zwecke und
-betroffenen Datentypen erklärt hat, löst du die Verbindung selbst über
-<strong>Apple Health verbinden</strong> aus und entscheidest anschließend in Apples
-Berechtigungsdialog über die einzelnen Lese- und Schreibzugriffe.</p>
-<p>Mit deiner ausdrücklichen Einwilligung liest TraceIt Schritte und aktive
-Kalorien aus Apple Health und schreibt von dir erfasste Gewichtseinträge in
-Apple Health. Health-Daten werden nur lokal für Aktivitäts-, Fortschritts- und
-Gewichtsfunktionen verwendet. Sie werden nicht an den Community-Dienst
+<p>Die Verbindung mit Apple Health ist optional. TraceIt fordert keine
+Leseberechtigung für Schritte oder aktive Kalorien an. Wenn du die optionale
+Gewichtssynchronisierung aktivierst, kannst du TraceIt im Berechtigungsdialog
+erlauben, von dir erfasste Gewichtseinträge in Apple Health zu schreiben.</p>
+<p>Für den optionalen Gewichtsimport fragt TraceIt erst nach deiner ausdrücklichen Aktion
+die Leseberechtigung nur für Körpergewicht an. TraceIt liest dann im Vordergrund die
+Gewichtsmessungen des gewählten Zeitraums samt Quelle, zeigt sie zur Prüfung an und
+übernimmt nur die von dir ausgewählten Werte als lokale Kopien in deinen Gewichtsverlauf.
+Es gibt keinen automatischen oder Hintergrund-Abgleich. Spätere Änderungen in Apple Health
+ändern die lokalen Kopien nicht.</p>
+<p>Health-Daten werden nur lokal für die Gewichtsfunktion verwendet. Sie werden nicht an den Community-Dienst
 übertragen und nicht für Werbung, Marketing oder Tracking genutzt. Du kannst
 deine Einwilligung für die Zukunft jederzeit widerrufen, indem du die
 Berechtigungen in den iOS-Einstellungen oder in der Health-App änderst.</p>
@@ -233,14 +297,15 @@ TraceIt-seitigen Support-, Datenschutz- und Moderationsfälle.</p>
 <h2 id="empfänger">Empfänger</h2>
 <p>Abhängig von deiner Nutzung können Daten verarbeitet werden:</p>
 <ul>
-<li>durch Apple für <strong>Mit Apple anmelden</strong>, Apple Health, TestFlight und den
-App Store;</li>
-<li>durch den Community-Dienstleister für Community-Konto, Community-Inhalte, Moderation und
-Meldungen;</li>
+<li>durch Apple für <strong>Mit Apple anmelden</strong>, Apple Health, Mitteilungen (Apple Push
+Notification Service), TestFlight und den App Store;</li>
+<li>durch den Community-Dienstleister für Community-Konto, Community-Inhalte, Moderation,
+Meldungen und ausdrücklich freigegebene Haushaltsbestände;</li>
+<li>durch die gewählte Website beim ausdrücklichen Rezept-URL-Import;</li>
 <li>durch deinen E-Mail-Anbieter, wenn du eine Supportnachricht absendest.</li>
 </ul>
-<p>Private Trackingdaten werden in TraceIt 1.0 nicht über den Community-Dienst oder eine
-private CloudKit-Datenbank synchronisiert.</p>
+<p>Private Trackingdaten werden in TraceIt 1.0 nicht über den Community-Dienst oder einen
+anderen Cloudspeicher synchronisiert.</p>
 <h2 id="rechtsgrundlagen">Rechtsgrundlagen</h2>
 <p>Soweit TraceIt als Verantwortlicher personenbezogene Daten verarbeitet und die
 DSGVO anwendbar ist, gelten folgende Rechtsgrundlagen:</p>
@@ -262,6 +327,8 @@ gesetzlichen Pflicht unterliegt.</li>
 <h2 id="speicherdauer">Speicherdauer</h2>
 <p>Lokale Daten bleiben gespeichert, bis du sie in TraceIt löschst, die App
 zurücksetzt oder die App und ihre Daten vom Gerät entfernst.
+Von dir außerhalb der App gespeicherte Backup-Dateien werden dadurch nicht
+gelöscht. Sie bleiben am gewählten Speicherort, bis du sie dort selbst löschst.
 Community-Kontodaten, Einreichungen, dazugehörige Community-Lebensmittelbilder,
 veröffentlichte Inhalte, Meldungen und zugehörige Moderations- und
 Sicherheitsdatensätze bleiben nur so lange
@@ -300,7 +367,7 @@ Verarbeitung und löschen die betroffenen Daten, soweit keine solche zwingende
 Aufbewahrung entgegensteht. Die Entscheidung zu einem DSGVO-Antrag oder einer
 Sperr-Anfechtung teilen wir dir per E-Mail mit den wesentlichen Gründen mit.
 Für den Sitz des Verantwortlichen in Bremen ist der
-<a href="https://www.datenschutz.bremen.de/wir-ueber-uns/online-meldungen/beschwerdeformular-15253" rel="nofollow">Landesbeauftragte für Datenschutz und Informationsfreiheit der Freien
+<a href="https://www.datenschutz.bremen.de/wir-ueber-uns/online-meldungen/beschwerdeformular-15253">Landesbeauftragte für Datenschutz und Informationsfreiheit der Freien
 Hansestadt Bremen</a>,
 Georgstraße 122–124, 27570 Bremerhaven,
 <a href="mailto:office@datenschutz.bremen.de">office@datenschutz.bremen.de</a>, zuständig.</p>
@@ -316,18 +383,18 @@ unter der in TraceIt und im App Store angegebenen Datenschutz-URL
 veröffentlicht.</p>
 <hr>
 <h1 id="privacy-policy-for-traceit">Privacy Policy for TraceIt</h1>
-<p><strong>Last updated: August 15, 2026</strong></p>
+<p><strong>Last updated: December 6, 2026</strong></p>
 <p>This Privacy Policy explains how the iOS app <strong>TraceIt</strong> processes personal
 data. TraceIt is a nutrition and progress app for iPhone.</p>
 <h2 id="controller-and-contact">Controller and Contact</h2>
-<p>Oliver Heidebroek<br>
+<p>Oliver Heidebroek
 Email: <a href="mailto:TraceItSupport@icloud.com">TraceItSupport@icloud.com</a></p>
 <h2 id="summary">Summary</h2>
 <p>In TraceIt 1.0, private profile, nutrition, diary, activity, weight, water,
-recipe, and settings data is stored locally on your iPhone. It is not
-transferred to the Community service or to a private CloudKit database. Only when you
-intentionally use Community features is the Community and account data
-described below transferred to the Community service.</p>
+recipe, and settings data is stored locally on your iPhone. It is not transferred to the
+Community service or to private cloud storage. Only when you intentionally use
+Community features or explicitly share household stock are the content and account
+records described below transferred to the service.</p>
 <p>TraceIt does not use advertising or tracking SDKs, does not track users across
 apps or websites, and does not sell personal data.</p>
 <h2 id="data-on-your-device">Data on Your Device</h2>
@@ -337,17 +404,74 @@ apps or websites, and does not sell personal data.</p>
 activity level, nutrition goal, and unit system;</li>
 <li>nutrition and diary data such as meals, foods, servings, nutrition values,
 barcodes, favorites, and custom foods;</li>
-<li>weight, water, activities, steps, active calories, notes, and daily progress;</li>
+<li>weight, water, notes, and daily progress, plus any local legacy activity
+entries created with an earlier test version;</li>
 <li>recipes, ingredients, preparation steps, servings, and optional images;</li>
 <li>camera and photo input for barcodes, nutrition labels, and food or recipe
 images;</li>
 <li>app settings and onboarding status.</li>
 </ul>
-<p>This private data stays local unless you choose to export it, share it, or
+<p>This private data stays local unless you choose to save it in a backup, share it, or
 explicitly include it with a food submission. If a local food has an image and
 you confirm its submission, that food image is transferred to the Community
 service together with the review copy. Recipe images and all other local images
 are not transferred with a Community submission in TraceIt 1.0.</p>
+<h2 id="widget-and-quick-actions">Widget and Quick Actions</h2>
+<p>If you add the TraceIt widget to your Home Screen, it shows today’s calories
+left and water. To do this, TraceIt stores a small daily summary in a shared
+storage area on your device (App Group) that only TraceIt and its widget can
+read. These values never leave your device and are marked as sensitive, so iOS
+can hide them in locked or shared views. Widget buttons and the quick actions on
+the app icon only open the matching place in the app and never record anything
+by themselves.</p>
+<h2 id="encrypted-backups">Encrypted Backups</h2>
+<p>You can explicitly save your local private data in an encrypted backup through the iOS file
+dialog. TraceIt 1.0 does not offer an unencrypted CSV or JSON export. Portable
+<code>.traceitbackup</code> files contain the
+complete local data set, local images, and diary and supplement reminder settings and are
+encrypted with a password you choose. The password is processed only on your device, is not
+stored by TraceIt or transferred to the Community service, and cannot be recovered if lost.</p>
+<p>You choose the storage location and therefore whether a file provider you select processes
+the backup file. TraceIt and the controller do not receive this file. A restore
+fully validates the file and, after you confirm again, replaces the local private data set;
+it does not change your separate Community account.</p>
+<h2 id="explicitly-shared-household">Explicitly Shared Household</h2>
+<p>After signing in separately, you can explicitly create or join a household and
+share shopping items, pantry stock, and meal-prep stock. Only confirmed sharing
+transfers these records, including product links, quantities, units, and purchase
+effect receipts, to the service. Other household members can view and edit the
+shared records. Membership and a member name you choose are part of this feature.
+Signing in alone shares no local data. Pending changes remain locally queued and
+are retried when synchronization is possible.
+Weekly plan data that was shared with the household in an earlier test version may
+remain on the server and be visible to its members.</p>
+<p>Diary, profile, goals, weight, water, supplements, HealthKit data, and person-linked
+consumption records are not shared. Shopping items
+enter the shared shopping list only after explicit confirmation.</p>
+<h2 id="household-notifications">Household Notifications</h2>
+<p>If you are in a shared household, you can turn on notifications for that household.
+Only turning them on requests the iOS notification permission. The Community service
+then stores this device's push token (an identifier Apple assigns for notifications)
+together with your Community account and whether it is a test or App Store version.
+When another member changes the shopping list, pantry, or meal prep, a notification with
+the household name, the member name, and the kind of change is sent to your devices
+through the Apple Push Notification service. These notifications contain no diary,
+weight, or health data.</p>
+<p>If you turn notifications off, sign out, or delete your Community account, the push
+token is deleted.</p>
+<h2 id="recipe-import-from-a-url">Recipe Import from a URL</h2>
+<p>When you explicitly import a public HTTPS recipe address, the app requests the
+selected website and any redirect destinations. The website operator receives
+technically necessary connection data, including the IP address and requested URL.
+You review the draft locally; only saving creates a local recipe. Importing does
+not publish anything to Community.</p>
+<h2 id="local-reminders">Local Reminders</h2>
+<p>Diary and supplement reminders are optional and off by default. iOS notification
+permission is requested only when you enable a reminder. Times, weekdays, and
+routines stay on the device. Neutral notifications show no foods, calories,
+supplement names, or dosages. Tapping opens the relevant screen and records nothing.
+iOS, Focus, and system settings can limit delivery; this feature is not a medical
+or time-critical alarm.</p>
 <h2 id="community-account-and-content">Community Account and Content</h2>
 <p>You can read the public Community catalog without a Community account. Food or
 recipe submissions and structured content reports require a separate
@@ -391,16 +515,19 @@ management controls or by removing the app and its data from your device.</p>
 <h2 id="community-service-provider">Community Service Provider</h2>
 <p>TraceIt uses a technical Community service provider for authentication,
 submissions, moderation, reports, and the public catalog. The provider
-processes only the Community, account, and technical operational data
-described above, not your private tracking data.</p>
+processes only the Community, account, explicitly shared household, and technical
+operational data described above, not your private tracking data.</p>
 <h2 id="apple-health-1">Apple Health</h2>
-<p>Connecting Apple Health is optional. After TraceIt explains the purposes and
-affected data types, you initiate the connection yourself through <strong>Connect
-Apple Health</strong> and then choose the individual read and write permissions in
+<p>Connecting Apple Health is optional. TraceIt does not request read access to
+steps or active calories. If you enable optional weight synchronization, you
+can allow TraceIt to write weight entries you record to Apple Health in
 Apple's authorization sheet.</p>
-<p>With your explicit consent, TraceIt reads steps and active calories from Apple
-Health and writes weight entries you record to Apple Health. Health data is
-used locally only for activity, progress, and weight features. It is not
+<p>For the optional weight import, TraceIt asks for read access to body weight only, and only
+after you start it. TraceIt then reads the weight measurements of the period you choose,
+including their source, in the foreground, shows them for review, and copies only the values
+you select into your local weight history. There is no automatic or background sync. Later
+changes in Apple Health do not change these local copies.</p>
+<p>Health data is used locally only for the weight feature. It is not
 transferred to the Community service and is not used for advertising,
 marketing, or tracking. You can withdraw your consent for the future at any
 time by changing the permissions in iOS Settings or the Health app.</p>
@@ -426,14 +553,15 @@ named above handles TraceIt-side support, data protection, and moderation cases.
 <h2 id="recipients">Recipients</h2>
 <p>Depending on your use, data may be processed:</p>
 <ul>
-<li>by Apple for <strong>Sign in with Apple</strong>, Apple Health, TestFlight, and the
-App Store;</li>
-<li>by the Community service provider for the Community account, Community content, moderation, and
-reports;</li>
+<li>by Apple for <strong>Sign in with Apple</strong>, Apple Health, notifications (Apple Push
+Notification service), TestFlight, and the App Store;</li>
+<li>by the Community service provider for the Community account, Community content, moderation,
+reports, and explicitly shared household stock;</li>
+<li>by your selected website when you explicitly import a recipe URL;</li>
 <li>by your email provider when you send a support message.</li>
 </ul>
-<p>Private tracking data is not synchronized through the Community service or a private
-CloudKit database in TraceIt 1.0.</p>
+<p>Private tracking data is not synchronized through the Community service or any other cloud
+storage in TraceIt 1.0.</p>
 <h2 id="legal-bases">Legal Bases</h2>
 <p>Where TraceIt acts as controller and the GDPR applies, the following legal
 bases apply:</p>
@@ -452,7 +580,9 @@ obligation.</li>
 </ul>
 <h2 id="retention">Retention</h2>
 <p>Local data remains until you delete it in TraceIt, reset the app, or remove the
-app and its data. Community account data, submissions, associated Community
+app and its data. Backup files you store outside the app are not deleted by
+those actions. They remain at the selected location until you delete them there.
+Community account data, submissions, associated Community
 food images, published content, reports, and related moderation and security records remain only while the
 Community account exists or until they are removed earlier through moderation.
 In-app account deletion removes them as described above. Support email is
@@ -485,7 +615,7 @@ we stop the contested processing and delete the affected data unless such
 mandatory retention applies. We communicate the decision on a GDPR request or
 Community account restriction appeal by email and include the main reasons.
 For the controller's establishment in Bremen, the competent authority is the
-<a href="https://www.datenschutz.bremen.de/wir-ueber-uns/online-meldungen/beschwerdeformular-15253" rel="nofollow">State Commissioner for Data Protection and Freedom of Information of the Free
+<a href="https://www.datenschutz.bremen.de/wir-ueber-uns/online-meldungen/beschwerdeformular-15253">State Commissioner for Data Protection and Freedom of Information of the Free
 Hanseatic City of Bremen</a>,
 Georgstraße 122–124, 27570 Bremerhaven,
 <a href="mailto:office@datenschutz.bremen.de">office@datenschutz.bremen.de</a>.</p>
