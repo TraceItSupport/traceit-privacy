@@ -113,6 +113,22 @@ Websitebetreiber erhält dabei technisch notwendige Verbindungsdaten, unter ande
 die IP-Adresse und die abgerufene URL. Du prüfst den Entwurf lokal; erst dein
 Speichern legt ein lokales Rezept an. Daraus entsteht keine Community-Veröffentlichung.
 
+## Produktsuche über Open Food Facts
+
+Findest du ein verpacktes Produkt weder in deinen eigenen Lebensmitteln noch im
+Community-Katalog, fragt die App bei **Open Food Facts** nach, einer freien,
+offenen Lebensmitteldatenbank (Open Food Facts, Frankreich). Übertragen werden nur
+der gescannte Barcode oder dein Suchbegriff. Open Food Facts erhält dabei technisch
+notwendige Verbindungsdaten, unter anderem die IP-Adresse. Dein Tagebuch, dein
+Profil, deine Gesundheitsdaten und dein Community-Konto werden nicht übertragen; die
+Anfrage enthält keine Kennung, die dich oder dein Gerät identifiziert.
+
+Verwendest du ein gefundenes Produkt, speichert TraceIt es als eigenes Lebensmittel
+lokal auf deinem Gerät. Es wird nicht an den Community-Dienst übertragen. Ohne
+Internetverbindung findet keine Anfrage statt. Die Datenschutzhinweise von Open Food
+Facts findest du unter
+[world.openfoodfacts.org/privacy](https://world.openfoodfacts.org/privacy).
+
 ## Lokale Erinnerungen
 
 Tagebuch- und Supplement-Erinnerungen sind optional und zunächst ausgeschaltet.
@@ -244,6 +260,7 @@ Abhängig von deiner Nutzung können Daten verarbeitet werden:
 - durch den Community-Dienstleister für Community-Konto, Community-Inhalte, Moderation,
   Meldungen und ausdrücklich freigegebene Haushaltsbestände;
 - durch die gewählte Website beim ausdrücklichen Rezept-URL-Import;
+- durch Open Food Facts bei der Produktsuche (nur Barcode oder Suchbegriff);
 - durch deinen E-Mail-Anbieter, wenn du eine Supportnachricht absendest.
 
 Private Trackingdaten werden in TraceIt 1.0 nicht über den Community-Dienst oder einen
@@ -441,6 +458,20 @@ technically necessary connection data, including the IP address and requested UR
 You review the draft locally; only saving creates a local recipe. Importing does
 not publish anything to Community.
 
+## Product Search via Open Food Facts
+
+If a packaged product is neither in your own foods nor in the Community catalog,
+the app asks **Open Food Facts**, a free, open food database (Open Food Facts,
+France). Only the scanned barcode or your search term is sent. Open Food Facts
+receives technically necessary connection data, including the IP address. Your
+diary, profile, health data, and Community account are not sent; the request
+contains no identifier for you or your device.
+
+If you use a product that was found, TraceIt saves it as your own food locally on
+your device. It is not sent to the Community service. Without an internet
+connection, no request is made. See the Open Food Facts privacy notice at
+[world.openfoodfacts.org/privacy](https://world.openfoodfacts.org/privacy).
+
 ## Local Reminders
 
 Diary and supplement reminders are optional and off by default. iOS notification
@@ -556,6 +587,7 @@ Depending on your use, data may be processed:
 - by the Community service provider for the Community account, Community content, moderation,
   reports, and explicitly shared household stock;
 - by your selected website when you explicitly import a recipe URL;
+- by Open Food Facts for product search (barcode or search term only);
 - by your email provider when you send a support message.
 
 Private tracking data is not synchronized through the Community service or any other cloud
