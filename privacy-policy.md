@@ -1,6 +1,6 @@
 # Datenschutzerklärung für TraceIt
 
-**Stand: 6. Dezember 2026**
+**Stand: 13. Dezember 2026**
 
 Diese Datenschutzerklärung beschreibt, wie die iOS-App **TraceIt**
 personenbezogene Daten verarbeitet. TraceIt ist eine Ernährungs- und
@@ -33,8 +33,9 @@ Je nach Nutzung verarbeitet TraceIt lokal:
   Aktivitätslevel, Ernährungsziel und Einheitensystem;
 - Ernährungs- und Tagebuchdaten wie Mahlzeiten, Lebensmittel, Portionsgrößen,
   Nährwerte, Barcodes, Favoriten und eigene Lebensmittel;
-- Gewicht, Wasser, Notizen und Tagesfortschritt sowie gegebenenfalls lokale
-  Aktivitäts-Alteinträge aus einer früheren Testversion;
+- Gewicht, Wasser, Notizen und Tagesfortschritt;
+- Sport-Einträge wie Art, Dauer und optional geschätzte Kalorien sowie dein
+  wöchentliches Sportziel;
 - Rezepte, Zutaten, Zubereitungsschritte, Portionen und optionale Bilder;
 - Kamera- und Fotoeingaben für Barcodes, Nährwerttabellen sowie Lebensmittel-
   oder Rezeptbilder;
@@ -138,6 +139,21 @@ und Routinen bleiben auf dem Gerät. Neutrale Mitteilungen nennen keine Lebensmi
 Kalorien, Supplementnamen oder Dosierungen. Antippen öffnet die Ansicht und bucht
 nichts. iOS, Focus und Systemeinstellungen können die Zustellung begrenzen; die
 Funktion ist kein medizinischer oder zeitkritischer Alarm.
+
+## Abo und Käufe
+
+TraceIt ist ein automatisch verlängerbares Abo mit optionaler kostenloser
+Testphase. Kauf, Zahlung, Verlängerung, Kündigung und Erstattung laufen
+vollständig über deinen Apple-Account und den App Store. TraceIt erhält dabei
+keine Zahlungsdaten und weder deinen Namen noch deine E-Mail-Adresse. Die App
+prüft den Abo-Status nur auf deinem Gerät anhand der von Apple signierten
+Kaufbelege (StoreKit) und speichert lokal, ob zuletzt ein aktives Abo bestand.
+Es gibt dafür keinen eigenen Server und kein Konto bei TraceIt. Für die
+Verarbeitung durch Apple gilt die Datenschutzrichtlinie von Apple.
+
+Startest du eine Testphase, kann TraceIt dich zwei Tage vor ihrem Ende mit einer
+lokalen Mitteilung erinnern. Die iOS-Mitteilungsberechtigung wird dafür erst nach
+dem Abschluss erfragt; die Erinnerung bleibt auf dem Gerät.
 
 ## Community-Konto und Community-Inhalte
 
@@ -272,7 +288,7 @@ anderen Cloudspeicher synchronisiert.
 Soweit TraceIt als Verantwortlicher personenbezogene Daten verarbeitet und die
 DSGVO anwendbar ist, gelten folgende Rechtsgrundlagen:
 
-- Die für das Community-Konto und die von dir angeforderten
+- Die für das Abo, das Community-Konto und die von dir angeforderten
   Community-Funktionen objektiv erforderliche Verarbeitung erfolgt zur Vertragserfüllung
   (Art. 6 Abs. 1 lit. b DSGVO).
 - Einwilligungsbasierte optionale Verarbeitungen erfolgen auf Grundlage von
@@ -355,7 +371,7 @@ veröffentlicht.
 
 # Privacy Policy for TraceIt
 
-**Last updated: December 6, 2026**
+**Last updated: December 13, 2026**
 
 This Privacy Policy explains how the iOS app **TraceIt** processes personal
 data. TraceIt is a nutrition and progress app for iPhone.
@@ -384,8 +400,9 @@ Depending on your use, TraceIt locally processes:
   activity level, nutrition goal, and unit system;
 - nutrition and diary data such as meals, foods, servings, nutrition values,
   barcodes, favorites, and custom foods;
-- weight, water, notes, and daily progress, plus any local legacy activity
-  entries created with an earlier test version;
+- weight, water, notes, and daily progress;
+- sport entries such as type, duration, and optional estimated calories, plus
+  your weekly sport goal;
 - recipes, ingredients, preparation steps, servings, and optional images;
 - camera and photo input for barcodes, nutrition labels, and food or recipe
   images;
@@ -482,6 +499,20 @@ routines stay on the device. Neutral notifications show no foods, calories,
 supplement names, or dosages. Tapping opens the relevant screen and records nothing.
 iOS, Focus, and system settings can limit delivery; this feature is not a medical
 or time-critical alarm.
+
+## Subscription and Purchases
+
+TraceIt is an auto-renewable subscription with an optional free trial. Purchase,
+payment, renewal, cancellation, and refunds are handled entirely by your Apple
+Account and the App Store. TraceIt does not receive payment data, your name, or
+your email address. The app checks the subscription status only on your device
+using purchase records signed by Apple (StoreKit) and stores locally whether a
+subscription was last active. There is no TraceIt server or TraceIt account for
+this. Apple's Privacy Policy applies to Apple's processing.
+
+If you start a free trial, TraceIt can remind you with a local notification two
+days before it ends. iOS notification permission is requested for this only
+after you subscribe; the reminder stays on the device.
 
 ## Community Account and Content
 
@@ -600,8 +631,8 @@ storage in TraceIt 1.0.
 Where TraceIt acts as controller and the GDPR applies, the following legal
 bases apply:
 
-- Processing that is objectively necessary for the Community account and
-  Community functions you request is based on performance of a contract
+- Processing that is objectively necessary for the subscription, the Community
+  account, and Community functions you request is based on performance of a contract
   (Art. 6(1)(b)).
 - Consent-based optional processing is based on Art. 6(1)(a). Where Apple
   Health data is processed, your explicit consent under Art. 9(2)(a) applies
