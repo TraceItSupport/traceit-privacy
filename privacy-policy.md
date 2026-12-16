@@ -50,13 +50,15 @@ werden in TraceIt 1.0 nicht mit einer Community-Einreichung übertragen.
 
 ## Widget und Schnellaktionen
 
-Wenn du das TraceIt-Widget auf deinem Home-Bildschirm hinzufügst, zeigt es die
-verbleibenden Kalorien und das Wasser von heute. Dafür legt TraceIt eine kleine
+Wenn du ein TraceIt-Widget auf deinem Home-Bildschirm oder Sperrbildschirm
+hinzufügst, zeigt es je nach Widget und Größe Werte von heute: verbleibende und
+verzehrte Kalorien, dein Kalorienziel, Protein, Kohlenhydrate und Fett mit ihren
+Zielen, Kalorien je Mahlzeit und Wasser. Einzelne Lebensmittel zeigt es nicht. Dafür legt TraceIt eine kleine
 Tageszusammenfassung in einem gemeinsamen Speicherbereich auf deinem Gerät ab
-(App Group), den nur TraceIt und sein Widget lesen können. Diese Werte verlassen
+(App Group), den nur TraceIt und seine Widgets lesen können. Diese Werte verlassen
 dein Gerät nicht und werden von iOS als vertraulich gekennzeichnet, sodass das
 System sie in gesperrten oder geteilten Ansichten ausblenden kann. Der
-Wasser-Knopf im Widget und der Siri-Kurzbefehl „Wasser erfassen“ tragen Wasser
+Wasser-Knopf in den Widgets und der Siri-Kurzbefehl „Wasser erfassen“ tragen Wasser
 direkt ein, ohne die App zu öffnen; auch dieser Eintrag bleibt auf deinem Gerät.
 Alle anderen Widget-Knöpfe und die Schnellaktionen am App-Symbol öffnen nur die
 passende Stelle in der App.
@@ -420,12 +422,14 @@ are not transferred with a Community submission in TraceIt 1.0.
 
 ## Widget and Quick Actions
 
-If you add the TraceIt widget to your Home Screen, it shows today’s calories
-left and water. To do this, TraceIt stores a small daily summary in a shared
-storage area on your device (App Group) that only TraceIt and its widget can
+If you add a TraceIt widget to your Home Screen or Lock Screen, it shows values
+for today, depending on the widget and size: calories left and eaten, your calorie
+goal, protein, carbs, and fat with their goals, calories per meal, and water. It
+does not show individual foods. To do this, TraceIt stores a small daily summary in a shared
+storage area on your device (App Group) that only TraceIt and its widgets can
 read. These values never leave your device and are marked as sensitive, so iOS
 can hide them in locked or shared views. The water
-button in the widget and the Siri shortcut “Log water” record water directly
+button in the widgets and the Siri shortcut “Log water” record water directly
 without opening the app; this entry also stays on your device. All other widget
 buttons and the quick actions on the app icon only open the matching place in the
 app.
