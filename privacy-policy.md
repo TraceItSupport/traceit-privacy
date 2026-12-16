@@ -1,6 +1,6 @@
 # Datenschutzerklärung für TraceIt
 
-**Stand: 13. Dezember 2026**
+**Stand: 16. Dezember 2026**
 
 Diese Datenschutzerklärung beschreibt, wie die iOS-App **TraceIt**
 personenbezogene Daten verarbeitet. TraceIt ist eine Ernährungs- und
@@ -55,9 +55,11 @@ verbleibenden Kalorien und das Wasser von heute. Dafür legt TraceIt eine kleine
 Tageszusammenfassung in einem gemeinsamen Speicherbereich auf deinem Gerät ab
 (App Group), den nur TraceIt und sein Widget lesen können. Diese Werte verlassen
 dein Gerät nicht und werden von iOS als vertraulich gekennzeichnet, sodass das
-System sie in gesperrten oder geteilten Ansichten ausblenden kann. Widget-Knöpfe
-und die Schnellaktionen am App-Symbol öffnen nur die passende Stelle in der App
-und tragen nichts selbst ein.
+System sie in gesperrten oder geteilten Ansichten ausblenden kann. Der
+Wasser-Knopf im Widget und der Siri-Kurzbefehl „Wasser erfassen“ tragen Wasser
+direkt ein, ohne die App zu öffnen; auch dieser Eintrag bleibt auf deinem Gerät.
+Alle anderen Widget-Knöpfe und die Schnellaktionen am App-Symbol öffnen nur die
+passende Stelle in der App.
 
 ## Verschlüsselte Backups
 
@@ -116,10 +118,12 @@ Speichern legt ein lokales Rezept an. Daraus entsteht keine Community-Veröffent
 
 ## Produktsuche über Open Food Facts
 
-Findest du ein verpacktes Produkt weder in deinen eigenen Lebensmitteln noch im
-Community-Katalog, fragt die App bei **Open Food Facts** nach, einer freien,
-offenen Lebensmitteldatenbank (Open Food Facts, Frankreich). Übertragen werden nur
-der gescannte Barcode oder dein Suchbegriff. Open Food Facts erhält dabei technisch
+Für verpackte Produkte nutzt die App **Open Food Facts**, eine freie, offene
+Lebensmitteldatenbank (Open Food Facts, Frankreich). Gibst du in der Suche nach
+Lebensmitteln mindestens drei Zeichen ein, fragt die App nach einer kurzen
+Tipppause dort nach, auch wenn es schon eigene oder Community-Treffer gibt. Einen gescannten Barcode fragt sie dort
+nur ab, wenn er weder in deinen eigenen Lebensmitteln noch im Community-Katalog
+steht. Übertragen werden nur der gescannte Barcode oder dein Suchbegriff. Open Food Facts erhält dabei technisch
 notwendige Verbindungsdaten, unter anderem die IP-Adresse. Dein Tagebuch, dein
 Profil, deine Gesundheitsdaten und dein Community-Konto werden nicht übertragen; die
 Anfrage enthält keine Kennung, die dich oder dein Gerät identifiziert. Gibt es ein
@@ -194,7 +198,7 @@ Konten sperren.
 ## Community-Konto löschen
 
 Du kannst dein Community-Konto direkt in der App unter
-**Einstellungen → Daten und Datenschutz → Community-Konto** dauerhaft löschen.
+**Einstellungen → Community-Konto** dauerhaft löschen.
 Nach deiner Bestätigung versucht TraceIt zunächst, die Verbindung zu
 **Mit Apple anmelden** serverseitig zu widerrufen. Anschließend werden das
 Community-Authentifizierungskonto, das gespeicherte verschlüsselte
@@ -371,7 +375,7 @@ veröffentlicht.
 
 # Privacy Policy for TraceIt
 
-**Last updated: December 13, 2026**
+**Last updated: December 16, 2026**
 
 This Privacy Policy explains how the iOS app **TraceIt** processes personal
 data. TraceIt is a nutrition and progress app for iPhone.
@@ -420,9 +424,11 @@ If you add the TraceIt widget to your Home Screen, it shows today’s calories
 left and water. To do this, TraceIt stores a small daily summary in a shared
 storage area on your device (App Group) that only TraceIt and its widget can
 read. These values never leave your device and are marked as sensitive, so iOS
-can hide them in locked or shared views. Widget buttons and the quick actions on
-the app icon only open the matching place in the app and never record anything
-by themselves.
+can hide them in locked or shared views. The water
+button in the widget and the Siri shortcut “Log water” record water directly
+without opening the app; this entry also stays on your device. All other widget
+buttons and the quick actions on the app icon only open the matching place in the
+app.
 
 ## Encrypted Backups
 
@@ -478,9 +484,12 @@ not publish anything to Community.
 
 ## Product Search via Open Food Facts
 
-If a packaged product is neither in your own foods nor in the Community catalog,
-the app asks **Open Food Facts**, a free, open food database (Open Food Facts,
-France). Only the scanned barcode or your search term is sent. Open Food Facts
+For packaged products, the app uses **Open Food Facts**, a free, open food database
+(Open Food Facts, France). When you type at least three characters in the food
+search, the app asks it after a short typing pause, even if there are already
+matches in your own foods or the Community. A scanned barcode is looked up there
+only if it is neither in your own foods nor in the Community catalog. Only the
+scanned barcode or your search term is sent. Open Food Facts
 receives technically necessary connection data, including the IP address. Your
 diary, profile, health data, and Community account are not sent; the request
 contains no identifier for you or your device. If there is a package photo, the
@@ -546,7 +555,7 @@ review submissions, remove content, and block abusive accounts.
 ## Delete Your Community Account
 
 You can permanently delete your Community account in the app under
-**Settings → Data and privacy → Community account**. After confirmation,
+**Settings → Community account**. After confirmation,
 TraceIt first attempts to revoke the **Sign in with Apple** connection on the
 server. It then deletes the Community authentication account, the stored encrypted
 revocation token, your food and recipe submissions, associated Community food
